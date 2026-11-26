@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "NQFG9R77M7.com.pacemodddd.relightingappios"
+        ],
+        "components": [
+          {
+            "/": "/tiktok/callback"
+          },
+          {
+            "/": "/tiktok/callback/"
+          }
+        ]
+      }
+    ]
+  }
+}
